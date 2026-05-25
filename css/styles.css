@@ -1,0 +1,12 @@
+.product-img {
+    transition: transform 0.3s ease;
+}
+
+.product-img:hover {
+    transform: scale(1.08);
+}
+
+.product-card {
+    border-radius: 10px;
+    overflow: hidden;
+}
